@@ -1,0 +1,87 @@
+{
+  "pod_version": "4.0",
+  "instrument": "ESPIX_EUR",
+  "granularity": "M1",
+  "chunk_start": "2010-08-01",
+  "chunk_end": "2010-08-31",
+  "parquet_file": "OANDA_ESPIXEUR_Spain-35_1_2010-08-01_to_2010-08-31.parquet",
+  "data_file": "OANDA_ESPIXEUR_Spain-35_1_2010-08-01_to_2010-08-31.parquet",
+  "row_count": 0,
+  "first_candle": null,
+  "last_candle": null,
+  "csv_file": "OANDA_ESPIXEUR_Spain-35_1_2010-08-01_to_2010-08-31.parquet",
+  "csv_row_count": 0,
+  "csv_first_candle": null,
+  "csv_last_candle": null,
+  "status": "EMPTY",
+  "verified_at": "2026-12-07T08:26:42.000000000Z",
+  "generated_at": "2026-12-07T08:26:42.000000000Z",
+  "download_request": {
+    "total_api_blocks_in_run": 2307,
+    "chunk_api_blocks": 10,
+    "chunk_permanent_errors": 0,
+    "permanent_error_details": [],
+    "all_block_outcomes": [
+      {
+        "from": "2010-07-28T17:20:00Z",
+        "to": "2010-08-01T04:40:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2010-08-01T04:40:00Z",
+        "to": "2010-08-04T16:00:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2010-08-04T16:00:00Z",
+        "to": "2010-08-08T03:20:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2010-08-08T03:20:00Z",
+        "to": "2010-08-11T14:40:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2010-08-11T14:40:00Z",
+        "to": "2010-08-15T02:00:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2010-08-15T02:00:00Z",
+        "to": "2010-08-18T13:20:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2010-08-18T13:20:00Z",
+        "to": "2010-08-22T00:40:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2010-08-22T00:40:00Z",
+        "to": "2010-08-25T12:00:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2010-08-25T12:00:00Z",
+        "to": "2010-08-28T23:20:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2010-08-28T23:20:00Z",
+        "to": "2010-09-01T10:40:00Z",
+        "code": 200,
+        "msg": "OK"
+      }
+    ]
+  }
+}
