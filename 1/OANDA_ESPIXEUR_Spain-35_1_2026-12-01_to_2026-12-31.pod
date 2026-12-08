@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_ESPIXEUR_Spain-35_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_ESPIXEUR_Spain-35_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 2772,
+  "row_count": 3639,
   "first_candle": {
     "time": 1796108400,
     "Time": "2026-12-01T07:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 3
   },
   "last_candle": {
-    "time": 1796631780,
-    "Time": "2026-12-07T08:23:00.000000000Z",
-    "open": 19495.1,
-    "high": 19499.1,
-    "low": 19489.6,
-    "close": 19489.6,
-    "volume": 29
+    "time": 1796730240,
+    "Time": "2026-12-08T11:44:00.000000000Z",
+    "open": 19577.4,
+    "high": 19581.4,
+    "low": 19576.4,
+    "close": 19580.4,
+    "volume": 10
   },
   "csv_file": "OANDA_ESPIXEUR_Spain-35_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 2772,
+  "csv_row_count": 3639,
   "csv_first_candle": {
     "time": 1796108400,
     "Time": "2026-12-01T07:00:00.000000000Z",
@@ -37,32 +37,26 @@
     "volume": 3
   },
   "csv_last_candle": {
-    "time": 1796631780,
-    "Time": "2026-12-07T08:23:00.000000000Z",
-    "open": 19495.1,
-    "high": 19499.1,
-    "low": 19489.6,
-    "close": 19489.6,
-    "volume": 29
+    "time": 1796730240,
+    "Time": "2026-12-08T11:44:00.000000000Z",
+    "open": 19577.4,
+    "high": 19581.4,
+    "low": 19576.4,
+    "close": 19580.4,
+    "volume": 10
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-07T08:27:27.000000000Z",
-  "generated_at": "2026-12-07T08:27:27.000000000Z",
+  "verified_at": "2026-12-08T11:45:23.000000000Z",
+  "generated_at": "2026-12-08T11:45:23.000000000Z",
   "download_request": {
-    "total_api_blocks_in_run": 2307,
-    "chunk_api_blocks": 2,
+    "total_api_blocks_in_run": 1,
+    "chunk_api_blocks": 1,
     "chunk_permanent_errors": 0,
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-11-30T11:20:00Z",
-        "to": "2026-12-03T22:40:00Z",
-        "code": 200,
-        "msg": "OK"
-      },
-      {
-        "from": "2026-12-03T22:40:00Z",
-        "to": "2026-12-07T08:24:00Z",
+        "from": "2026-12-07T08:18:00Z",
+        "to": "2026-12-08T11:45:00Z",
         "code": 200,
         "msg": "OK"
       }
